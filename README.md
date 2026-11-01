@@ -14,9 +14,9 @@
 
 🚀 Focado em desenvolvimento de software, Linux, redes e cibersegurança.
 
-🎮 Criador do projeto **MetaCampus**, uma recriação interativa do IFRO no Roblox.
+🎮 Criador do projeto **IFROblox**, uma recriação interativa do IFRO no Roblox.
 
-🧠 Atualmente aprendendo arquitetura de redes, Blender e game design.
+🧠 Atualmente aprendendo arquitetura de redes, python e harness.
 
 💻 Interesse em projetos Open Source voltados para educação e tecnologia.
 
