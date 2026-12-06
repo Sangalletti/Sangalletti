@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,lua,linux,git,github,html,css,mysql,arduino,vscode,blender"/>
+<img src="https://skillicons.dev/icons?i=python,lua,linux,git,github,html,css,cloudflare,kali,arduino,vscode,blender"/>
 
 </div>
 
